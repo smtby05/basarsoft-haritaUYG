@@ -1,0 +1,193 @@
+﻿/* --- Genel Sayfa ve Siyah Tema --- */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden;
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+
+/* --- Harita Alanı --- */
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+.ol-viewport {
+    background-color: #2b2b2b !important;
+}
+
+/* --- Butonlar --- */
+.top-controls {
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    z-index: 1000;
+    background: rgba(40, 40, 40, 0.9);
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+    .top-controls button {
+        padding: 8px 12px;
+        cursor: pointer;
+        border: 1px solid #666;
+        background-color: #333;
+        color: #f1f1f1;
+        margin-right: 5px;
+        border-radius: 4px;
+    }
+
+        .top-controls button:hover {
+            background-color: #444;
+        }
+
+        .top-controls button.active {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+
+#cancelBtn {
+    display: none; /* İptal butonu başlangıçta gizli */
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* --- Modal (Pop-up Pencere) Stilleri --- */
+.modal-backdrop {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background-color: #2a2a2a;
+    color: #f1f1f1;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #555;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+.modal-header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #555;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    .modal-header .close {
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+.modal-body input, .modal-body textarea, .modal-body button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    background-color: #333;
+    color: #f1f1f1;
+    border: 1px solid #666;
+    border-radius: 4px;
+}
+
+.modal-body button {
+    cursor: pointer;
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.modal-body table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.modal-body th, .modal-body td {
+    border: 1px solid #555;
+    padding: 8px;
+    text-align: left;
+}
+
+.modal-body th {
+    background-color: #333;
+}
+
+.modal-body .action-btn {
+    padding: 4px 8px;
+    cursor: pointer;
+    margin-right: 5px;
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+}
+
+/* --- OpenLayers Pop-up Stilleri --- */
+.ol-popup {
+    background-color: #2a2a2a;
+    border: 1px solid #555;
+    padding: 10px 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    position: absolute;
+    transform: translate(-50%, -100%);
+    bottom: 12px;
+    left: -50px;
+    white-space: nowrap;
+}
+
+    .ol-popup:after, .ol-popup:before {
+        top: 100%;
+        border: solid transparent;
+        content: " ";
+        height: 0;
+        width: 0;
+        position: absolute;
+        pointer-events: none;
+    }
+
+    .ol-popup:after {
+        border-top-color: #2a2a2a;
+        border-width: 10px;
+        left: 48px;
+        margin-left: -10px;
+    }
+
+    .ol-popup:before {
+        border-top-color: #555;
+        border-width: 11px;
+        left: 48px;
+        margin-left: -11px;
+    }
+
+.ol-popup-closer {
+    text-decoration: none;
+    position: absolute;
+    top: 2px;
+    right: 8px;
+    font-size: 1.2em;
+    color: #f1f1f1;
+}
+
+.ol-popup-content button {
+    margin-top: 10px;
+    width: 100%;
+    cursor: pointer;
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+    padding: 5px;
+    border-radius: 4px;
+}
